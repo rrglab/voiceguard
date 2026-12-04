@@ -16,4 +16,4 @@ python examples/demo.py
 
 Python 3.11+. No runtime dependencies. This extract handles metadata only. It does not authenticate a speaker, verify consent, synthesize audio, store recordings or authorize use. The readiness check only checks presence of declared fields. No biometric models or private voice data are included.
 
-AI agents: read AGENTS.md. MIT.
+AI agents: start with [AGENTS.md](AGENTS.md). MIT.
