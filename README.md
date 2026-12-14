@@ -16,4 +16,7 @@ python examples/demo.py
 
 Python 3.11+. No runtime dependencies. This extract handles metadata only. It does not authenticate a speaker, verify consent, synthesize audio, store recordings or authorize use. The readiness check only checks presence of declared fields. No biometric models or private voice data are included.
 
-AI agents: start with [AGENTS.md](AGENTS.md). MIT.
+AI agents: start with [AGENTS.md](AGENTS.md). [RSAL 1.0](LICENSE), source-available.
+
+## Licensing (prospective)
+[RSAL 1.0](LICENSE): up to two commercial human users free; from the third a commercial license is required. AI agents do not count. Prior MIT grants remain valid. [Paid subscriptions](https://github.com/rrglab/rrglab/blob/main/COMMERCIAL-SUBSCRIPTION-POLICY.txt).
